@@ -1,0 +1,1099 @@
+# Copyright (C) 2026 ReceiptEdit
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-25T18:39:04+00:00\n"
+"Project-Id-Version: ReceiptEdit Invoices for WooCommerce 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/receiptedit-invoices-for-woocommerce\n"
+"X-Domain: receiptedit-invoices-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: receiptedit-invoices-for-woocommerce.php:3
+msgid "ReceiptEdit Invoices for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: receiptedit-invoices-for-woocommerce.php:4
+msgid "https://receiptedit.com/developers"
+msgstr ""
+
+#. Description of the plugin
+#: receiptedit-invoices-for-woocommerce.php:5
+msgid "Correct invoices, EU e-invoices, credit notes and packing slips for your WooCommerce orders, made automatically with your free ReceiptEdit account."
+msgstr ""
+
+#. Author of the plugin
+#: receiptedit-invoices-for-woocommerce.php:10
+#: includes/class-receiptedit-admin.php:89
+msgid "ReceiptEdit"
+msgstr ""
+
+#. Author URI of the plugin
+#: receiptedit-invoices-for-woocommerce.php:11
+msgid "https://receiptedit.com"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:69
+#: includes/class-receiptedit-admin.php:269
+msgid "Settings"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:89
+#: includes/class-receiptedit-admin.php:276
+msgid "ReceiptEdit invoices"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:159
+msgid "ReceiptEdit Invoices is installed. Connect your free ReceiptEdit account to start making invoices."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:161
+msgid "Connect now"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:163
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:184
+#: includes/class-receiptedit-admin.php:217
+#: includes/class-receiptedit-order-admin.php:236
+#: includes/class-receiptedit-order-admin.php:267
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:228
+msgid "Your ReceiptEdit account is connected. New orders now get invoices automatically."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:240
+msgid "Disconnected. No more data is sent to ReceiptEdit until you connect again."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:268
+msgid "Account"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:270
+msgid "Download for your accountant"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:271
+#: includes/class-receiptedit-admin.php:599
+#: includes/class-receiptedit-admin.php:608
+msgid "Check an e-invoice"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:308
+msgid "The connection to your ReceiptEdit account ended:"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:310
+#: includes/class-receiptedit-admin.php:316
+#: includes/class-receiptedit-admin.php:601
+msgid "Connect your ReceiptEdit account"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:311
+msgid "Invoices are made by your free ReceiptEdit account, with your business name, address, tax IDs and logo. One click, no API key. Nothing is sent to ReceiptEdit until you connect."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:312
+msgid "No account yet? You can create one for free on the next screen."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:314
+msgid "This site does not use https. ReceiptEdit can only send your account back to a secure address, so connecting will not work until the site uses https."
+msgstr ""
+
+#. translators: 1: terms link, 2: privacy link
+#: includes/class-receiptedit-admin.php:319
+#, php-format
+msgid "By connecting you agree to the ReceiptEdit %1$s and %2$s."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:320
+msgid "terms"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:321
+msgid "privacy policy"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:326
+msgid "Connected"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:331
+msgid "Account:"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:334
+msgid "Unlimited for your shop: invoices made by this plugin have no monthly limit."
+msgstr ""
+
+#. translators: 1: documents made, 2: monthly limit
+#: includes/class-receiptedit-admin.php:337
+#, php-format
+msgid "Documents this month: %1$d of %2$d free."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:340
+msgid "Business details printed on your invoices"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:343
+msgid "Name"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:344
+msgid "Address"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:345
+msgid "Street"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:346
+msgid "Postal code"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:347
+msgid "City"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:348
+msgid "Country"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:349
+msgid "Tax ID / VAT ID"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:350
+msgid "Email"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:351
+msgid "Phone"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:352
+#: includes/class-receiptedit-admin.php:551
+msgid "Contact name"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:353
+#: includes/class-receiptedit-einvoice.php:303
+#: includes/class-receiptedit-einvoice.php:325
+msgid "Peppol ID"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:361
+msgid "Yes"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:361
+msgid "No"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:362
+msgid "Logo"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:365
+msgid "Your ReceiptEdit business profile is empty, so invoices use the store name and address from WooCommerce > Settings > General. Add your business details on receiptedit.com for tax IDs and a logo."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:367
+msgid "Edit on receiptedit.com"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:368
+msgid "Refresh"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:371
+msgid "Disconnecting ends this site's access to your ReceiptEdit account. Invoices already made stay on your orders."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:372
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:444
+msgid "My ReceiptEdit default"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:453
+msgid "Tip: WooCommerce rounds tax on each line, ReceiptEdit rounds the total per tax rate (the EU e-invoice rule). They can differ by a cent. Turn on \"Round tax at subtotal level\" in WooCommerce > Settings > Tax so invoices match your orders exactly. Until then, a cent gap is shown as a rounding line so the invoice total always equals the order total."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:457
+msgid "Invoices"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:459
+msgid "Make invoices automatically"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:460
+msgid "Make the invoice when an order reaches one of these statuses:"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:465
+msgid "Attach to emails"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:467
+msgid "If the invoice is not made yet when the email is sent, it is made right then. If ReceiptEdit cannot be reached, the email goes out without it and the invoice is made later."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:469
+msgid "Paid orders"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:473
+msgid "Invoice marked as paid"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:474
+msgid "Receipt instead of an invoice"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:480
+msgid "Numbering"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:484
+msgid "Prefix plus the order number"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:485
+msgid "My ReceiptEdit counter (no gaps, shared with my other ReceiptEdit apps)"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:489
+msgid "Invoice prefix"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:491
+msgid "Credit note prefix"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:495
+msgid "Invoice date"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:499
+msgid "The day the invoice is made"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:500
+msgid "The order date"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:506
+msgid "Language"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:510
+msgid "Layout"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:514
+msgid "Note on every invoice"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:516
+msgid "For example payment terms or a thank you. Leave empty to use the notes from your ReceiptEdit profile."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:518
+msgid "EU business sales"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:519
+msgid "Print the zero-rate VAT note on sales to businesses in other EU countries (intra-Community supply for goods, reverse charge for services)."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:522
+msgid "Refunds and customers"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:523
+msgid "Make a credit note for each refund of an invoiced order"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:525
+msgid "Attach the credit note to the refund email"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:527
+msgid "Customers can download their invoices in My Account > Orders"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:530
+msgid "E-invoices for business customers"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:531
+msgid "For orders with a company name and a VAT number, the invoice can be an EU e-invoice. Every file is checked against the official EN 16931 rules before it is used; if data is missing, the order screen says what to fix and a normal PDF invoice is made meanwhile."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:532
+msgid "E-invoices"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:533
+msgid "Make e-invoices for business customers in these countries"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:536
+msgid "Germany"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:537
+msgid "Belgium"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:538
+msgid "France"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:539
+msgid "Other EU countries"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:547
+msgid "Your details for e-invoices"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:548
+msgid "Your ReceiptEdit business profile comes first. These fields only fill gaps in it; the address comes from WooCommerce > Settings > General."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:550
+msgid "Your VAT ID"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:550
+msgid "Like DE123456789."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:551
+msgid "XRechnung needs a contact person, phone and email."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:552
+msgid "Contact phone"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:553
+msgid "Your Peppol ID"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:553
+msgid "Like 0208:0123456789. Optional when your VAT ID is from an EU country."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:554
+msgid "IBAN for payments"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:554
+msgid "Optional. Without it the bank transfer account from WooCommerce is used, or the way the customer paid."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:555
+msgid "BIC"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:567
+msgid "When the plugin is deleted"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:567
+msgid "Files"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:568
+msgid "Also delete the stored invoice files (settings and the connection are always removed)"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:583
+msgid "Download invoices as a ZIP file"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:584
+msgid "All invoices, e-invoices and credit notes of orders placed in the chosen dates, with a CSV list of numbers, dates and amounts. Up to 500 orders per file."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:585
+msgid "From"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:586
+msgid "To"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:588
+msgid "This server has no ZIP support (the PHP zip extension). Ask your host to turn it on."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:590
+msgid "Download ZIP"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:600
+msgid "The check is done by ReceiptEdit, so it needs a connected account. Nothing is sent to ReceiptEdit until you connect."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:609
+msgid "Upload an XRechnung, Peppol, UBL, CII, Factur-X or ZUGFeRD file (XML or PDF, up to 10 MB), for example one a supplier sent you. When you click \"Check file\", the file is sent to receiptedit.com and checked against EN 16931, XRechnung, Peppol and Factur-X rules. ReceiptEdit does not store it."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:611
+msgid "Check file"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:629
+msgid "Valid"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:629
+msgid "Not valid"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:638
+#: includes/class-receiptedit-order-admin.php:212
+msgid "Checked:"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:641
+msgid "Errors"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:642
+msgid "Warnings"
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:748
+msgid "Connect your ReceiptEdit account first. Nothing is sent to ReceiptEdit until you connect."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:754
+msgid "Choose an XML or PDF file to check."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:759
+msgid "The file must be 10 MB or smaller."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:766
+#: includes/class-receiptedit-admin.php:834
+msgid "This is not an XML or PDF file."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:822
+msgid "The file could not be uploaded."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:859
+msgid "Choose a start and an end date."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:893
+msgid "This server has no ZIP support (the PHP zip extension)."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:934
+msgid "No invoices were found for these orders."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:957
+msgid "Could not make the ZIP file."
+msgstr ""
+
+#: includes/class-receiptedit-admin.php:970
+msgid "Could not read the ZIP file."
+msgstr ""
+
+#: includes/class-receiptedit-api.php:37
+#: includes/class-receiptedit-connection.php:371
+#: includes/class-receiptedit-documents.php:470
+#: includes/class-receiptedit-documents.php:712
+#: includes/class-receiptedit-documents.php:795
+msgid "Connect your ReceiptEdit account first (WooCommerce > ReceiptEdit)."
+msgstr ""
+
+#. translators: %s: technical error message
+#: includes/class-receiptedit-api.php:77
+#, php-format
+msgid "Could not reach receiptedit.com (%s)."
+msgstr ""
+
+#: includes/class-receiptedit-api.php:98
+msgid "The connection to your ReceiptEdit account has ended. Connect it again."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-receiptedit-api.php:113
+#, php-format
+msgid "ReceiptEdit answered with HTTP %d."
+msgstr ""
+
+#. translators: %s: message from ReceiptEdit
+#: includes/class-receiptedit-api.php:133
+#, php-format
+msgid "Monthly document limit reached: %s Invoices will be made automatically when the limit resets."
+msgstr ""
+
+#: includes/class-receiptedit-api.php:159
+#: includes/class-receiptedit-api.php:246
+#: includes/class-receiptedit-api.php:299
+#: includes/class-receiptedit-api.php:391
+msgid "ReceiptEdit sent an answer this plugin could not read."
+msgstr ""
+
+#: includes/class-receiptedit-api.php:173
+msgid "Classic invoice"
+msgstr ""
+
+#: includes/class-receiptedit-api.php:177
+msgid "Modern invoice"
+msgstr ""
+
+#: includes/class-receiptedit-api.php:278
+msgid "ReceiptEdit did not send a PDF."
+msgstr ""
+
+#: includes/class-receiptedit-api.php:343
+msgid "ReceiptEdit sent a file link this plugin does not trust."
+msgstr ""
+
+#: includes/class-receiptedit-api.php:357
+msgid "This document has no ReceiptEdit ID."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:206
+msgid "Could not reach receiptedit.com. Please try again in a minute."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:210
+msgid "ReceiptEdit did not accept this site."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:245
+msgid "Your site must use https to connect. ReceiptEdit only sends accounts back to secure addresses (or to localhost while testing)."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:287
+msgid "This connection request has expired or was started in another session. Please click Connect again."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:291
+msgid "The answer did not come from receiptedit.com."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:295
+msgid "The connection was not allowed on receiptedit.com."
+msgstr ""
+
+#. translators: %s: error code from receiptedit.com
+#: includes/class-receiptedit-connection.php:298
+#, php-format
+msgid "ReceiptEdit could not connect this site (%s). Please try again."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:301
+msgid "ReceiptEdit did not send a connection code. Please try again."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:342
+msgid "Could not reach receiptedit.com."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:350
+msgid "ReceiptEdit did not accept the connection."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:401
+msgid "The ReceiptEdit connection is being renewed. Please try again."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:424
+msgid "The connection to your ReceiptEdit account has ended. Connect it again in WooCommerce > ReceiptEdit."
+msgstr ""
+
+#: includes/class-receiptedit-connection.php:478
+msgid "Not connected."
+msgstr ""
+
+#: includes/class-receiptedit-documents.php:164
+msgid "The refund no longer exists."
+msgstr ""
+
+#. translators: 1: ReceiptEdit total, 2: WooCommerce total, 3: ReceiptEdit tax, 4: WooCommerce tax
+#: includes/class-receiptedit-documents.php:337
+#, php-format
+msgid "ReceiptEdit worked out total %1$s and tax %3$s; WooCommerce has total %2$s and tax %4$s. WooCommerce rounds tax on each line, ReceiptEdit rounds it once per tax rate. A rounding line was added where needed so the printed total matches the order."
+msgstr ""
+
+#. translators: 1: ReceiptEdit total, 2: WooCommerce total, 3: ReceiptEdit tax, 4: WooCommerce tax
+#: includes/class-receiptedit-documents.php:337
+msgid "To match exactly, turn on \"Round tax at subtotal level\" in WooCommerce > Settings > Tax."
+msgstr ""
+
+#: includes/class-receiptedit-documents.php:429
+msgid "This invoice is being made right now."
+msgstr ""
+
+#: includes/class-receiptedit-documents.php:440
+msgid "Something went wrong while making the invoice. See WooCommerce > Status > Logs."
+msgstr ""
+
+#. translators: 1: total on the document, 2: order total
+#: includes/class-receiptedit-documents.php:587
+#, php-format
+msgid "The document total %1$s differs from the order total %2$s."
+msgstr ""
+
+#. translators: 1: document number, 2: e-invoice format note
+#: includes/class-receiptedit-documents.php:607
+#, php-format
+msgid "ReceiptEdit %1$s %2$s made%3$s."
+msgstr ""
+
+#: includes/class-receiptedit-documents.php:607
+msgid "receipt"
+msgstr ""
+
+#: includes/class-receiptedit-documents.php:607
+msgid "invoice"
+msgstr ""
+
+#: includes/class-receiptedit-documents.php:670
+msgid "This credit note is being made right now."
+msgstr ""
+
+#: includes/class-receiptedit-documents.php:681
+msgid "Something went wrong while making the credit note. See WooCommerce > Status > Logs."
+msgstr ""
+
+#. translators: 1: credit note number, 2: refund amount
+#: includes/class-receiptedit-documents.php:779
+#, php-format
+msgid "ReceiptEdit credit note %1$s made for the refund of %2$s."
+msgstr ""
+
+#: includes/class-receiptedit-documents.php:851
+msgid "The file is missing. Use Regenerate to make it again."
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:277
+#: includes/class-receiptedit-warnings.php:52
+msgid "street"
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:278
+#: includes/class-receiptedit-warnings.php:55
+msgid "city"
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:279
+#: includes/class-receiptedit-warnings.php:58
+msgid "postal code"
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:280
+#: includes/class-receiptedit-warnings.php:61
+msgid "country"
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:289
+msgid "VAT ID"
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:293
+msgid "contact name"
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:294
+msgid "phone"
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:295
+#: includes/class-receiptedit-einvoice.php:322
+msgid "email"
+msgstr ""
+
+#. translators: %s: list of missing fields
+#: includes/class-receiptedit-einvoice.php:307
+#, php-format
+msgid "Your business details are missing: %s. Add them to your ReceiptEdit business profile or in the e-invoice settings of this plugin."
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:316
+msgid "company name"
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:319
+msgid "valid VAT ID (like DE123456789)"
+msgstr ""
+
+#. translators: %s: list of missing fields
+#: includes/class-receiptedit-einvoice.php:329
+#, php-format
+msgid "The customer's billing details are missing: %s."
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:332
+msgid "E-invoices allow at most 2 decimals; this order currency uses 3."
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:337
+msgid "Some lines carry more than one tax. E-invoices need one VAT rate per line."
+msgstr ""
+
+#: includes/class-receiptedit-einvoice.php:340
+msgid "Taxes are turned off in WooCommerce, so this domestic e-invoice would show no VAT. Turn on taxes in WooCommerce > Settings > General."
+msgstr ""
+
+#: includes/class-receiptedit-frontend.php:70
+#: includes/class-receiptedit-order-admin.php:121
+msgid "Receipt"
+msgstr ""
+
+#: includes/class-receiptedit-frontend.php:70
+#: includes/class-receiptedit-order-admin.php:121
+#: includes/class-receiptedit-order-admin.php:367
+#: includes/class-receiptedit-order-admin.php:371
+msgid "Invoice"
+msgstr ""
+
+#. translators: %s: invoice number
+#: includes/class-receiptedit-frontend.php:92
+#, php-format
+msgid "Download invoice %s"
+msgstr ""
+
+#: includes/class-receiptedit-frontend.php:94
+msgid "Download e-invoice (XML)"
+msgstr ""
+
+#. translators: %s: credit note number
+#: includes/class-receiptedit-frontend.php:98
+#, php-format
+msgid "Download credit note %s"
+msgstr ""
+
+#: includes/class-receiptedit-frontend.php:123
+msgid "You cannot download this document."
+msgstr ""
+
+#: includes/class-receiptedit-frontend.php:135
+msgid "This document is not available right now. Please try again later or contact the shop."
+msgstr ""
+
+#: includes/class-receiptedit-mapper.php:197
+msgid "Customer"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:43
+msgid "ReceiptEdit invoice"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:103
+msgid "Connect your ReceiptEdit account to make invoices."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:104
+msgid "Connect"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:113
+msgid "Check before sending"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:131
+msgid "Totals and taxes match the order."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:133
+msgid "Download PDF"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:135
+msgid "Download XML"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:139
+msgid "Regenerate"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:141
+msgid "No invoice yet."
+msgstr ""
+
+#. translators: %s: e-invoice format
+#: includes/class-receiptedit-order-admin.php:145
+#, php-format
+msgid "This order gets an e-invoice: %s."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:147
+msgid "Create invoice"
+msgstr ""
+
+#. translators: %s: time
+#: includes/class-receiptedit-order-admin.php:153
+#, php-format
+msgid "Trying again at %s."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:157
+msgid "Queued: the invoice is being made in the background."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:163
+msgid "Credit notes"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:176
+msgid "queued"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:179
+msgid "Create credit note"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:181
+msgid "make the invoice first"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:188
+msgid "Packing slip"
+msgstr ""
+
+#. translators: %s: e-invoice format
+#: includes/class-receiptedit-order-admin.php:205
+#, php-format
+msgid "E-invoice %s: valid"
+msgstr ""
+
+#. translators: %s: e-invoice format
+#: includes/class-receiptedit-order-admin.php:207
+#, php-format
+msgid "E-invoice %s: not valid"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:218
+msgid "Made and checked by ReceiptEdit. The second check could not run:"
+msgstr ""
+
+#. translators: %s: e-invoice format
+#: includes/class-receiptedit-order-admin.php:222
+#, php-format
+msgid "E-invoice %s not made. A PDF invoice was made instead."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:224
+msgid "Fix this, then click Regenerate."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:240
+#: includes/class-receiptedit-order-admin.php:271
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:245
+msgid "Refund not found."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:246
+msgid "Credit note made."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:249
+msgid "Invoice made."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:281
+msgid "There is no credit note for this refund yet."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:285
+msgid "This order has no invoice yet."
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:303
+msgid "Create ReceiptEdit invoices"
+msgstr ""
+
+#: includes/class-receiptedit-order-admin.php:304
+msgid "Download ReceiptEdit invoices (ZIP)"
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/class-receiptedit-order-admin.php:352
+#, php-format
+msgid "%d invoice is being made in the background."
+msgid_plural "%d invoices are being made in the background."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-receiptedit-order-admin.php:397
+msgid "Failed"
+msgstr ""
+
+#: includes/class-receiptedit-plugin.php:40
+msgid "ReceiptEdit Invoices for WooCommerce needs WooCommerce. Please install and activate WooCommerce."
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:120
+msgid "New order (to the shop)"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:121
+msgid "Order on hold"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:122
+msgid "Processing order"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:123
+msgid "Completed order"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:124
+msgid "Order details (sent by hand from the order screen)"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:135
+msgid "Automatic: the customer's language, else the site language"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:136
+msgid "Site language"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:137
+msgid "English"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:138
+msgid "Spanish"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:139
+msgid "French"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:140
+msgid "German"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:141
+msgid "Portuguese"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:142
+msgid "Italian"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:143
+msgid "Dutch"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:144
+msgid "Hindi"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:145
+msgid "Arabic"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:146
+msgid "Chinese (Simplified)"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:147
+msgid "Japanese"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:158
+msgid "No e-invoice (PDF invoice only)"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:159
+msgid "ZUGFeRD 2 (PDF with the XML inside)"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:160
+msgid "Factur-X (PDF with the XML inside)"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:161
+msgid "XRechnung 3.0, UBL XML (plus a PDF copy)"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:162
+msgid "XRechnung 3.0, CII XML (plus a PDF copy)"
+msgstr ""
+
+#: includes/class-receiptedit-settings.php:163
+msgid "Peppol BIS Billing 3.0, UBL XML (plus a PDF copy)"
+msgstr ""
+
+#: includes/class-receiptedit-storage.php:49
+msgid "Could not make the private invoice folder in wp-content/uploads."
+msgstr ""
+
+#: includes/class-receiptedit-storage.php:78
+msgid "WordPress cannot write files on this server."
+msgstr ""
+
+#: includes/class-receiptedit-storage.php:83
+msgid "Could not save the invoice file."
+msgstr ""
+
+#: includes/class-receiptedit-warnings.php:36
+msgid "Business order from the EU or UK without a VAT number. If the customer is VAT registered, ask for the number (it is printed on the invoice and needed for zero-rated EU sales and e-invoices)."
+msgstr ""
+
+#. translators: 1: VAT number, 2: country code
+#: includes/class-receiptedit-warnings.php:43
+#, php-format
+msgid "The VAT number %1$s does not start with the billing country code %2$s."
+msgstr ""
+
+#: includes/class-receiptedit-warnings.php:49
+msgid "name"
+msgstr ""
+
+#. translators: %s: list of missing address parts
+#: includes/class-receiptedit-warnings.php:65
+#, php-format
+msgid "The billing address is missing: %s."
+msgstr ""
+
+#. translators: %s: country name
+#: includes/class-receiptedit-warnings.php:70
+#, php-format
+msgid "Taxes are turned off in WooCommerce, so this invoice shows no VAT or GST. If you are registered for VAT or GST for sales to %s, turn on taxes in WooCommerce > Settings > General."
+msgstr ""
+
+#. translators: 1: e-invoice format, 2: what is missing
+#: includes/class-receiptedit-warnings.php:77
+#, php-format
+msgid "E-invoice (%1$s) cannot be made yet: %2$s"
+msgstr ""
